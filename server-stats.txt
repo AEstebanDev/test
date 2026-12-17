@@ -1,2 +1,0 @@
-HarvestAmountMultiplier=10
-XPMultiplier=10
